@@ -1,16 +1,54 @@
-# React + Vite
+# 🏢 VendorBridge 
+> **Enterprise B2B Procurement & Vendor Management Platform**
+> *Built for the OdooXksv'26 Hackathon*
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![VendorBridge Banner](https://img.shields.io/badge/Status-Live_Deployment-success?style=for-the-badge&logo=firebase) 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
 
-Currently, two official plugins are available:
+## 📖 Overview
+Enterprise procurement today is handled through disconnected email threads, lost PDF attachments, and a complete lack of transparency. **VendorBridge** modernizes and centralizes this process.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+VendorBridge provides a secure, role-based platform where Procurement Officers can generate Requests for Quotation (RFQs), targeted vendors can securely submit their bids, and administrators can compare quotations side-by-side. 
 
-## React Compiler
+With a built-in multi-tier approval workflow, VendorBridge automatically enforces compliance, locks in single-vendor selections, generates digital Purchase Orders (PDFs), and tracks the entire financial lifecycle through an immutable activity log.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Core Features
+*   🔐 **Role-Based Access Control (RBAC):** Distinct, secure environments for Admins, Managers, and Vendors.
+*   📝 **Dynamic RFQ Generation:** Create, assign, and publish targeted procurement requests.
+*   📊 **Side-by-Side Bidding:** Compare vendor quotations efficiently on a single, clean dashboard.
+*   ⛔ **Automated Compliance:** Selecting a winning quotation automatically rejects competing vendors and locks the RFQ.
+*   ✅ **Multi-Tier Approvals:** Strict enterprise-grade approval steppers required before finalizing any purchase.
+*   📄 **Client-Side PDF Generation:** Instantly generate branded, downloadable Purchase Orders without server overhead.
+*   📈 **Data Visualization:** Real-time dashboards with visual analytics on procurement spend.
+*   📜 **Immutable Audit Trail:** Comprehensive activity logs tracking every interaction in the workflow.
 
-## Expanding the ESLint configuration
+## 🛠️ Technology Stack
+*   **Frontend:** React (Vite), TailwindCSS, React-Router
+*   **Backend / Database:** Firebase Authentication, Cloud Firestore
+*   **Data Visualization:** Recharts
+*   **PDF Generation:** jsPDF & jsPDF-AutoTable
+*   **Hosting:** Firebase Hosting
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Local Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/PreetDarji22/VendorERP-Platform.git
+   cd VendorERP-Platform
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+## 🌐 Live Demo
+The application is fully deployed and accessible at:
+👉 **[https://ventorerp-65258.web.app](https://ventorerp-65258.web.app)**
